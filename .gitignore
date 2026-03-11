@@ -1,0 +1,6 @@
+.env
+*.csv
+unenroll_progress.json
+*.csv:Zone.Identifier
+__pycache__/
+*.pyc
